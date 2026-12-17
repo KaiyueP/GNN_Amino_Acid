@@ -1,1 +1,1 @@
-This is a jupyter notebook for construction of GNN to describe amino acid molecule from atomic level.
+This is a jupyter notebook for construction of GNN to describe amino acid molecule from atomic level and peptide chain from residue level to construct a hierarchical GNN for peptide antimicrobial activity classification.
